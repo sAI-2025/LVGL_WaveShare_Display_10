@@ -1,0 +1,30 @@
+Command: cmake -G Ninja -DPYTHON_DEPS_CHECKED=1 -DPYTHON=C:\Espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe -DESP_PLATFORM=1 -DCCACHE_ENABLE=1 C:\Users\chssr\Desktop\Project\ESP32-P4-NANO_Demo\ESP-IDF\09_lvgl_demo_v9
+CMake Warning at C:/Espressif/frameworks/esp-idf-v5.5.2/tools/cmake/build.cmake:627 (message):
+  WARNING: The following Kconfig variables were used in "if" clauses, but not
+  found in any Kconfig file:
+
+      ESP_LVGL_ADAPTER_ENABLE_BUTTON, introduced by espressif/button, defined in (unknown)
+      ESP_LVGL_ADAPTER_ENABLE_DECODER, introduced by espressif/esp_lv_decoder, defined in (unknown)
+      ESP_LVGL_ADAPTER_ENABLE_FREETYPE, introduced by espressif/freetype, defined in (unknown)
+      ESP_LVGL_ADAPTER_ENABLE_FS, introduced by espressif/esp_lv_fs, defined in (unknown)
+      ESP_LVGL_ADAPTER_ENABLE_KNOB, introduced by espressif/knob, defined in (unknown)
+
+  
+
+Call Stack (most recent call first):
+  C:/Espressif/frameworks/esp-idf-v5.5.2/tools/cmake/project.cmake:740 (idf_build_process)
+  CMakeLists.txt:12 (project)
+
+
+info: INFO: Symbol BSP_I2S_NUM defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    C:\Users\chssr\Desktop\Project\ESP32-P4-NANO_Demo\ESP-IDF\09_lvgl_demo_v9\components\bsp_extra\Kconfig:2
+    C:\Users\chssr\Desktop\Project\ESP32-P4-NANO_Demo\ESP-IDF\09_lvgl_demo_v9\managed_components\waveshare__esp32_p4_platform\Kconfig:30
+CMake Warning at C:/Espressif/frameworks/esp-idf-v5.5.2/tools/cmake/project.cmake:753 (message):
+  Missing kconfig option.  Re-run the build process...
+Call Stack (most recent call first):
+  CMakeLists.txt:12 (project)
+
+
+info: INFO: Symbol BSP_I2S_NUM defined in multiple locations (see below). Please check if this is a correct behavior or a random name match:
+    C:\Users\chssr\Desktop\Project\ESP32-P4-NANO_Demo\ESP-IDF\09_lvgl_demo_v9\components\bsp_extra\Kconfig:2
+    C:\Users\chssr\Desktop\Project\ESP32-P4-NANO_Demo\ESP-IDF\09_lvgl_demo_v9\managed_components\waveshare__esp32_p4_platform\Kconfig:30
